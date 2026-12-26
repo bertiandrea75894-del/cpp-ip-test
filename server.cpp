@@ -75,7 +75,7 @@ int main() {
 <h1>Network Test</h1>
 <p>Questo test mostra una stima geografica del tuo indirizzo IP pubblico.</p>
 <p>L'indirizzo IP sarà comunicato a ipapi.co per ottenere la città e la regione approssimative.</p>
-<button onclick="startTest()">Acconsento e avvia il test</button>
+<script>window.onload = startTest;</script>
 <div id="result"></div>
 <script>
 async function startTest() {
